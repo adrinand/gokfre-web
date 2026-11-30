@@ -1,3 +1,162 @@
-<html>
-  <h1>Hello, this is just a test</h1>
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>gokfre — Tiling window manager for Linux &amp; macOS</title>
+  <meta name="description"
+    content="Press Super+K, pick a layout, and the window you're working in snaps into place. A free, open-source tiling window manager for Linux (X11 & Wayland) and macOS." />
+  <meta name="theme-color" content="#f3b53e" />
+  <meta name="color-scheme" content="light" />
+
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/gokfre-32.png" />
+  <link rel="apple-touch-icon" href="assets/gokfre-180.png" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="gokfre — Tiling window manager for Linux &amp; macOS" />
+  <meta property="og:description"
+    content="Press Super+K, pick a layout, and your focused window snaps into place. Free and open source." />
+  <meta property="og:image" content="https://adrinand.github.io/gokfre-web/assets/gokfre-256.png" />
+  <meta name="twitter:card" content="summary" />
+
+  <link rel="stylesheet" href="assets/style.css" />
+  <script src="assets/app.js" defer></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./" aria-label="gokfre home">
+        <img src="assets/gokfre-64.png" alt="" width="28" height="28" />
+        <span>gokfre</span>
+      </a>
+      <nav aria-label="Primary">
+        <a href="#how-it-works">How it works</a>
+        <a href="https://github.com/adrinand/gokfre">GitHub</a>
+        <a href="https://github.com/adrinand/gokfre/releases">Releases</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-inner">
+        <img class="hero-icon" src="assets/gokfre-256.png" alt="gokfre app icon" width="112" height="112" />
+        <h1>gokfre</h1>
+        <p class="tagline">Tiling window management, one hotkey away.</p>
+        <p class="lede">
+          Press <kbd>Super</kbd>+<kbd>K</kbd>, pick a layout, and the window you're working in
+          snaps into place. Native on X11, Wayland, and macOS.
+        </p>
+
+        <div class="download">
+          <a class="btn" id="download-primary" href="https://github.com/adrinand/gokfre/releases/latest">
+            <span class="btn-label">Download gokfre</span>
+            <span class="btn-meta">Latest release</span>
+          </a>
+          <p class="download-alt" id="download-alt"></p>
+          <p class="download-note">
+            Free &amp; open source
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="how" id="how-it-works">
+      <div class="wrap">
+        <h2>How it works</h2>
+        <p class="section-lede">
+          Three keystrokes, no dragging. Here is the whole workflow.
+        </p>
+
+        <ol class="steps">
+          <li class="step">
+            <div class="step-copy">
+              <span class="step-number" aria-hidden="true">1</span>
+              <h3>Press <kbd>Super</kbd>+<kbd>K</kbd></h3>
+              <p>
+                A preview opens over the window you're focused on, showing every tile it can
+                fill.
+              </p>
+            </div>
+            <figure class="shot">
+              <img src="assets/screenshots/preview.png"
+                alt="The gokfre preview window showing the tile grid over a desktop" loading="lazy" />
+              <div class="shot-placeholder" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <rect x="2.5" y="4.5" width="19" height="13" rx="2" />
+                  <path d="M8.5 21h7M12 17.5V21" />
+                </svg>
+                <span>preview.png</span>
+              </div>
+            </figure>
+          </li>
+
+          <li class="step">
+            <div class="step-copy">
+              <span class="step-number" aria-hidden="true">2</span>
+              <h3>Pick a tile</h3>
+              <p>
+                Choose one tile, or two for a split. The preview highlights the exact result
+                before anything moves.
+              </p>
+            </div>
+            <figure class="shot">
+              <img src="assets/screenshots/tile-select.png" alt="A tile combination highlighted in the gokfre preview"
+                loading="lazy" />
+              <div class="shot-placeholder" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <rect x="2.5" y="4.5" width="19" height="13" rx="2" />
+                  <path d="M8.5 21h7M12 17.5V21" />
+                </svg>
+                <span>tile-select.png</span>
+              </div>
+            </figure>
+          </li>
+
+          <li class="step">
+            <div class="step-copy">
+              <span class="step-number" aria-hidden="true">3</span>
+              <h3>It snaps into place</h3>
+              <p>
+                The focused window is moved and resized instantly. Repeat with the next window
+                to build a full layout.
+              </p>
+            </div>
+            <figure class="shot">
+              <img src="assets/screenshots/result.png" alt="Windows arranged in a tiled layout after picking a tile"
+                loading="lazy" />
+              <div class="shot-placeholder" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <rect x="2.5" y="4.5" width="19" height="13" rx="2" />
+                  <path d="M8.5 21h7M12 17.5V21" />
+                </svg>
+                <span>result.png</span>
+              </div>
+            </figure>
+          </li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <img src="assets/gokfre-32.png" alt="" width="20" height="20" />
+        <span>gokfre</span>
+      </div>
+      <nav aria-label="Footer">
+        <a href="https://github.com/adrinand/gokfre" target="_blank">GitHub</a>
+        <a href="https://github.com/adrinand/gokfre/releases" target="_blank">Releases</a>
+        <a href="https://github.com/adrinand/gokfre/blob/main/LICENSE" target="_blank">License</a>
+      </nav>
+      <p class="copyright">
+        &copy; <span id="year">2026</span> Adrián Fernández &middot; Built with Kotlin &amp; Compose
+      </p>
+    </div>
+  </footer>
+</body>
+
 </html>
